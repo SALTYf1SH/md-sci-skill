@@ -1,0 +1,55 @@
+# title: 用 Quarto 写作中文学术论文
+# subtitle: 一个简单的示例
+# author:
+#   name: Tom Ben
+#   email: email@example.edu
+
+# --- 目录与清单标题设置 ---
+toc-title: 目&nbsp;&nbsp;录
+lofTitle: "图清单"
+lotTitle: "表清单"
+lof: true                          # 显式开启图清单生成
+lot: true                          # 显式开启表清单生成
+
+# --- 章节与编号全局设置 ---
+numberSections: true
+sectionsDepth: -1
+chapters: true
+
+# --- 公式块排版设置 ---
+tableEqns: true
+eqnBlockTemplate: |
+    `<w:pPr><w:pStyle w:val="Compact"/><w:tabs><w:tab w:val="center" w:leader="none" w:pos="4253" /><w:tab w:val="right" w:leader="none" w:pos="8505" /></w:tabs></w:pPr><w:r><w:tab /></w:r>`{=openxml} $$t$$ `<w:r><w:tab /></w:r>`{=openxml} $$i$$
+eqnBlockInlineMath: true
+
+# --- 题注前缀与分隔符 ---
+figureTitle: "图"
+tableTitle: "表"
+titleDelim: " "
+
+# --- 交叉引用前缀 ---
+figPrefix:
+  - "图"
+tblPrefix:
+  - "表"
+eqnPrefix:
+  - "式"
+
+# --- 编号模板 (用于正文引用) ---
+figPrefixTemplate: $$p$$$$i$$
+tblPrefixTemplate: $$p$$$$i$$
+eqnPrefixTemplate: $$p$$（$$i$$）    # 引用使用全角括号
+
+# --- 题注生成模板 ---
+# $$t$$ 将配合 Python 脚本生成的 short-caption 实现清单简洁化
+figureTemplate: $$figureTitle$$$$i$$$$titleDelim$$ $$t$$
+tableTemplate: $$tableTitle$$$$i$$$$titleDelim$$ $$t$$
+
+# --- 标点符号与分隔设置 ---
+rangeDelim: "—"
+pairDelim: "、"
+lastDelim: "、"
+refDelim: "、"
+
+# --- 参考文献设置 ---
+reference-section-title: "参考文献"

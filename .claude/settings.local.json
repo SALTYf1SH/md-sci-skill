@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(dir)",
+      "Bash(python -c:*)",
+      "Bash(dir:*)",
+      "Bash(python scripts/dissertation_handler.py prepare \"E:\\\\AutoTSTPipeline\\\\test_citations.md\" --output_dir \"E:\\\\AutoTSTPipeline\\\\test_staging\")",
+      "Bash(python ../.claude/skills/markdown-sci-writer/scripts/bootstrap_sci_project.py --topic \"State-of-the-Art Generative Image Models\" --stage issues:*)",
+      "Bash(python:*)",
+      "Bash(python3 .claude/skills/deep-learning-engineer/scripts/bootstrap_model.py --title \"rl-pfc-calibration\")"
+    ],
+    "defaultMode": "bypassPermissions"
+  }
+}

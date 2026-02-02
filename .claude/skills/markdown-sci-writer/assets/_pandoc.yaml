@@ -1,0 +1,30 @@
+toc: true
+toc-depth: 3
+metadata-file: ${VAULT}/_metadata.yaml
+bibliography: ${VAULT}/references/My Library.bib
+csl: ${VAULT}/_styles/gb-numeric.csl  # Author-year style, `gb-numeric.csl` for numeric style
+reference-doc: ${VAULT}/_styles/cumtb-phd-thesis.docx
+# template: _styles/custom.openxml
+
+resource-path: 
+  - ${VAULT}
+  - ${ATTACHMENT_DIR}
+  - ${ATTACHMENT_DIR}/chap01
+  - ${ATTACHMENT_DIR}/chap02
+  - ${ATTACHMENT_DIR}/chap03
+  - ${ATTACHMENT_DIR}/chap04
+  - ${ATTACHMENT_DIR}/chap05
+  - ${ATTACHMENT_DIR}/chap06
+  - ${ATTACHMENT_DIR}/chap07
+  - ${ATTACHMENT_DIR}/chap08
+
+filters:
+  - pandoc-crossref
+  - citeproc
+  - ${VAULT}/_extensions/pagebreak.lua  # use `\newpage` to insert page break
+  - ${VAULT}/_extensions/localize-cnbib.lua
+  - ${VAULT}/_extensions/ignore-softbreaks/ignore-softbreaks.lua
+  - ${VAULT}/_extensions/remove-spaces/remove-spaces.lua
+  - ${VAULT}/_extensions/remove-citation-hyperlinks.lua
+  # - ${VAULT}/_extensions/front-section-break.lua
+  # - ${VAULT}/_extensions/end-section-break.lua

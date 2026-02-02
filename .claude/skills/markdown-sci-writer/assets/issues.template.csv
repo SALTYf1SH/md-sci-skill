@@ -1,0 +1,7 @@
+ID,Phase,Title,Description,Target_Citations,Visualization,Acceptance,Status,Verified_Citations,Notes
+R1,Research,Initial Literature Scan,Find 10-15 key papers relevant to the topic.,15,,List of papers with summaries in notes,TODO,0,
+W1,Writing,Introduction,Write the introduction chapter covering background and problem statement.,5,,Draft complete and reviewed,TODO,0,
+W2,Writing,Literature Review,Write the literature review chapter.,20,,Draft complete,TODO,0,
+W3,Writing,Methodology,Describe the methods used.,5,Flowchart,Draft complete,TODO,0,
+Q1,QA,Citation Verification,Verify all citations against the library.,0,,All citations verified,TODO,0,
+Q2,QA,Final Compilation,Compile and check formatting.,0,,Word doc generated without errors,TODO,0,
